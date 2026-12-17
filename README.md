@@ -21,6 +21,14 @@ data had to be right, on time and usable in the field. MSc, Computer Science maj
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<h3>Berkut Token Report</h3>
+<p>A permanent local history of token usage in Claude Code, OpenAI Codex and Google Antigravity, with an offline
+dashboard for usage, API-equivalent cost and plan quota. Open source, beta for Windows; macOS is experimental.</p>
+<p><a href="https://github.com/RamazanKartal/berkut-token-report">Code and install →</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>Berkut Eye - Learning System</h3>
 <p>Turns trusted sources on any topic into narrated, visual lessons with spaced-repetition review. Every sentence
